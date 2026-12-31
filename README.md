@@ -1,4 +1,4 @@
-<h1 align="center" style="color:#FFFFFF;">.:Hi there! I'm Xandra Nicole Ansano ♥*♦:.</h1>
+<h1 align="center" style="color:#FFFFFF;">Hi there! I'm Xandra Nicole Ansano ♥:.</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?color=F4C2C2&center=true&vCenter=true&width=650&lines=Information+Systems+Student;Aspiring+Graphic+Designer;Future+UI/UX+Designer;Davao+del+Norte+State+College" />
