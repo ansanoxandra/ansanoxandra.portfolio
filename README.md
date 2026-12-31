@@ -1,4 +1,4 @@
-<h1 align="center" style="color:#FFFFFF;">.:♦*♥ Hi there! I'm Xandra Nicole Ansano ♥*♦:.</h1>
+<h1 align="center" style="color:#FFFFFF;">.:Hi there! I'm Xandra Nicole Ansano ♥*♦:.</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?color=F4C2C2&center=true&vCenter=true&width=650&lines=Information+Systems+Student;Aspiring+Graphic+Designer;Future+UI/UX+Designer;Davao+del+Norte+State+College" />
@@ -24,11 +24,11 @@ My goal is to continue growing as a designer and IT professional, creating work 
 
 ### ♦ **Projects**
 
-- **Portfolio Website** — A personal portfolio website built using HTML and CSS, showcasing my skills, projects, and design work.
-- **Google Site Portfolio** — An online portfolio built on Google Sites featuring my design services, work samples, and contact information.
-- **Print & Layout Designs** — Various graphic design outputs including tarpaulin layouts, ID photo editing, poster-making, and document formatting.
-- **System Analysis and Development Manuscript** — A structured manuscript documenting the analysis, design, and development of a proposed information system as part of BSIS coursework.
-- **IT Research Paper** — An academic research paper exploring an IT-related topic relevant to information systems and technology trends.
+- **Portfolio Website** - A personal portfolio website built using HTML and CSS, showcasing my skills, projects, and design work.
+- **Google Site Portfolio** - An online portfolio built on Google Sites featuring my design services, work samples, and contact information.
+- **Print & Layout Designs** - Various graphic design outputs including tarpaulin layouts, ID photo editing, poster-making, and document formatting.
+- **System Analysis and Development Manuscript** - A structured manuscript documenting the analysis, design, and development of a proposed information system as part of BSIS coursework.
+- **IT Research Paper** - An academic research paper exploring an IT-related topic relevant to information systems and technology trends.
 
 
 ---
