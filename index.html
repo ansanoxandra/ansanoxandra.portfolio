@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <title>XANDRA NICOLE ANSANO | Student Portfolio</title>
 
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 
     <style>
 
@@ -17,7 +17,13 @@
         }
 
         body{
-            background:#fafafa;
+            background:
+                radial-gradient(circle at 12% 18%, rgba(244,194,194,0.30), transparent 38%),
+                radial-gradient(circle at 88% 42%, rgba(211,232,248,0.40), transparent 38%),
+                radial-gradient(circle at 15% 78%, rgba(228,219,245,0.40), transparent 38%),
+                radial-gradient(circle at 85% 95%, rgba(253,243,200,0.40), transparent 35%),
+                linear-gradient(180deg,#fff8f6 0%,#f8f4fb 50%,#f4f8fb 100%);
+            background-attachment:fixed;
             color:#1a1a1a;
             font-family: 'Inter', sans-serif;
             font-weight:300;
@@ -94,13 +100,13 @@
         .bg-photo::before{
             content:'';
             position:absolute;
-            top:0;
-            right:0;
-            bottom:0;
-            left:0;
+            top:-60px;
+            right:-60px;
+            bottom:-60px;
+            left:-60px;
             background:url('Myprofile.jpg') center 25% / cover no-repeat;
-            filter:grayscale(100%);
-            opacity:0.35;
+            filter:grayscale(100%) blur(28px);
+            opacity:0.4;
         }
 
         /* PROFILE PICTURE */
@@ -146,11 +152,15 @@
         }
 
         .home p{
-            margin-top:24px;
-            max-width:600px;
-            line-height:1.9;
+            margin-top:16px;
+            max-width:520px;
+            line-height:1.7;
+            font-family:'Playfair Display', serif;
+            font-style:italic;
             font-size:15px;
-            color:#aaa;
+            font-weight:400;
+            letter-spacing:0.5px;
+            color:#e0e0e0;
         }
 
         /* BUTTON */
@@ -186,17 +196,18 @@
 
         /* lets the photo peek through at the top of About, then turns solid */
         #about{
-            background:linear-gradient(to bottom,rgba(250,250,250,0.55) 0,rgba(250,250,250,0.9) 160px,#fafafa 320px);
+            background:linear-gradient(to bottom,rgba(250,250,250,0.35) 0,rgba(250,250,250,0.9) 90px,rgba(250,250,250,0) 220px);
         }
 
         section h2{
             text-align:center;
             margin-bottom:50px;
-            color:#1a1a1a;
+            color:#111;
             font-family:'Playfair Display', serif;
-            font-size:36px;
-            font-weight:600;
-            letter-spacing:2px;
+            font-style:italic;
+            font-size:42px;
+            font-weight:700;
+            letter-spacing:1px;
         }
 
         section h2::after{
@@ -206,6 +217,19 @@
             height:2px;
             background:#f4c2c2;
             margin:12px auto 0;
+        }
+
+        /* soft tinted bands that fade in and out */
+        #skills{
+            background:linear-gradient(180deg,transparent 0%,rgba(253,228,207,0.38) 30%,rgba(228,219,245,0.32) 70%,transparent 100%);
+        }
+
+        #projects{
+            background:linear-gradient(180deg,transparent 0%,rgba(211,232,248,0.38) 30%,rgba(214,239,220,0.32) 70%,transparent 100%);
+        }
+
+        #contact{
+            background:linear-gradient(180deg,transparent 0%,rgba(251,213,213,0.38) 40%,rgba(253,243,200,0.28) 80%,transparent 100%);
         }
 
         /* ABOUT */
@@ -227,39 +251,53 @@
             hyphens:auto;
         }
 
-        /* SKILLS */
+        /* SKILLS (simple list) */
 
         .skills{
+            list-style:none;
             display:grid;
-            grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
-            gap:16px;
+            grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+            column-gap:70px;
+            max-width:860px;
+            margin:0 auto;
         }
 
-        .skill-box{
-            background:white;
-            padding:28px 20px;
-            min-height:100px;
+        .skill-item{
+            display:flex;
+            align-items:center;
+            gap:18px;
+            padding:16px 4px;
+            border-bottom:1px solid rgba(229,154,160,0.55);
+        }
+
+        .skill-item .ico{
+            width:46px;
+            height:46px;
+            flex:none;
+            border-radius:50%;
             display:flex;
             align-items:center;
             justify-content:center;
-            text-align:center;
-            border-radius:16px;
-            box-shadow:0 2px 15px rgba(0,0,0,0.06);
-            font-family:'Playfair Display', serif;
-            font-size:20px;
-            font-weight:600;
-            letter-spacing:0.5px;
-            line-height:1.3;
+            font-family:'Inter', sans-serif;
+            font-size:16px;
+            font-weight:700;
             color:#1a1a1a;
         }
 
-        .skill-box:nth-child(6n+1){ background:#fbd5d5; }
-        .skill-box:nth-child(6n+2){ background:#fde4cf; }
-        .skill-box:nth-child(6n+3){ background:#fdf3c8; }
-        .skill-box:nth-child(6n+4){ background:#d6efdc; }
-        .skill-box:nth-child(6n+5){ background:#d3e8f8; }
-        .skill-box:nth-child(6n+6){ background:#e4dbf5; }
+        .skill-item .lbl{
+            font-family:'Playfair Display', serif;
+            font-size:21px;
+            font-weight:600;
+            color:#1a1a1a;
+            line-height:1.3;
+        }
 
+        .skill-item:nth-child(6n+1) .ico{ background:#fbd5d5; }
+        .skill-item:nth-child(6n+2) .ico{ background:#fde4cf; }
+        .skill-item:nth-child(6n+3) .ico{ background:#fdf3c8; }
+        .skill-item:nth-child(6n+4) .ico{ background:#d6efdc; }
+        .skill-item:nth-child(6n+5) .ico{ background:#d3e8f8; }
+        .skill-item:nth-child(6n+6) .ico{ background:#e4dbf5; }
 
         /* PROJECTS */
 
@@ -522,9 +560,7 @@
         <h3>2nd Year · BSIS · Aspiring UI/UX Designer</h3>
 
         <p>
-            Welcome to my portfolio. I am a second-year Information Systems student
-            at Davao del Norte State College. I am passionate about design, technology,
-            and creating visuals that mean something.
+            Passionate about design, technology, and creating visuals that mean something.
         </p>
 
         <a href="https://github.com/ansanoxandra" class="btn">
@@ -591,19 +627,17 @@
 
         <h2>My Skills</h2>
 
-        <div class="skills">
-
-            <div class="skill-box">Adobe Photoshop</div>
-            <div class="skill-box">Canva Design</div>
-            <div class="skill-box">Poster Making</div>
-            <div class="skill-box">Acrylic Painting</div>
-            <div class="skill-box">MS Office Suite</div>
-            <div class="skill-box">UI/UX Design</div>
-            <div class="skill-box">Figma</div>
-            <div class="skill-box">Requirements Analysis</div>
-            <div class="skill-box">Coding (Learning)</div>
-
-        </div>
+        <ul class="skills">
+            <li class="skill-item"><span class="ico">Ps</span><span class="lbl">Adobe Photoshop</span></li>
+            <li class="skill-item"><span class="ico">Ca</span><span class="lbl">Canva Design</span></li>
+            <li class="skill-item"><span class="ico">&#10022;</span><span class="lbl">Poster Making</span></li>
+            <li class="skill-item"><span class="ico">&#10047;</span><span class="lbl">Acrylic Painting</span></li>
+            <li class="skill-item"><span class="ico">&#9638;</span><span class="lbl">MS Office Suite</span></li>
+            <li class="skill-item"><span class="ico">&#9703;</span><span class="lbl">UI/UX Design</span></li>
+            <li class="skill-item"><span class="ico">F</span><span class="lbl">Figma</span></li>
+            <li class="skill-item"><span class="ico">&#10003;</span><span class="lbl">Requirements Analysis</span></li>
+            <li class="skill-item"><span class="ico">&lt;/&gt;</span><span class="lbl">Coding (Learning)</span></li>
+        </ul>
 
     </section>
 
