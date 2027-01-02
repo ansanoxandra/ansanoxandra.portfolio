@@ -300,102 +300,76 @@
         .skill-item:nth-child(6n+6) .ico{ background:#e4dbf5; }
  
         /* PROJECTS */
- 
+
         .projects{
             display:grid;
             grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
             gap:20px;
             align-items:start;
         }
- 
+
         .project-box{
+            background:white;
+            padding:32px;
+            border-radius:16px;
+            box-shadow:0 2px 15px rgba(0,0,0,0.06);
             min-height:180px;
+            cursor:pointer;
+            transition:background 0.3s ease, transform 0.3s ease;
         }
-        
-        @media (hover:none){
-            .projects{
-                align-items:stretch;
-            }
+
+        /* color change on hover, and while open */
+        .project-box:hover,
+        .project-box:focus-visible,
+        .project-box.open{
+            background:#fbd5d5;
         }
-        
+
+        .project-box:hover{
+            transform:translateY(-3px);
+        }
+
         .project-box h3{
-            margin-bottom:0;
-            transition:margin-bottom 0.4s ease;
             color:#1a1a1a;
             font-family:'Playfair Display', serif;
             font-size:22px;
             font-weight:700;
         }
- 
+
         .project-box::after{
-            content:'Hover to read more';
+            content:'Click to read more';
             display:block;
             margin-top:8px;
             font-size:12px;
             font-weight:500;
             letter-spacing:1px;
             text-transform:uppercase;
-            color:#9a4f58;
+            color:#7a3640;
         }
- 
+
+        .project-box.open::after{
+            content:'Click to close';
+            margin-top:12px;
+        }
+
         .project-box p{
+            display:none;
+            margin-top:12px;
             font-size:16px;
             font-weight:400;
             color:#2b2b2b;
             line-height:1.75;
-            max-height:0;
-            opacity:0;
-            overflow:hidden;
-            transition:max-height 0.5s ease, opacity 0.4s ease;
         }
- 
-        /* open on hover (or keyboard focus) */
-        .project-box:hover p,
-        .project-box:focus-within p{
-            max-height:400px;
-            opacity:1;
+
+        .project-box.open p{
+            display:block;
         }
- 
-        .project-box:hover h3,
-        .project-box:focus-within h3{
-            margin-bottom:12px;
-        }
- 
-        .project-box:hover::after,
-        .project-box:focus-within::after{
-            display:none;
-        }
- 
-        /* touch screens have no hover, so show everything open */
-        @media (hover:none){
-            .project-box p{
-                max-height:none;
-                opacity:1;
-            }
-            .project-box h3{
-                margin-bottom:12px;
-            }
-            .project-box::after{
-                display:none;
-            }
-        }
- 
+
         .project-box strong{
             font-weight:700;
             color:#1a1a1a;
         }
- 
-        .project-box:hover p + p,
-        .project-box:focus-within p + p{
-            margin-top:10px;
-        }
- 
-        @media (hover:none){
-            .project-box p + p{
-                margin-top:10px;
-            }
-        }
- 
+
         /* CONTACT (calling card) */
  
         .contact-box{
@@ -778,8 +752,26 @@
         window.addEventListener('scroll', fadePhoto, {passive:true});
         window.addEventListener('resize', fadePhoto);
         fadePhoto();
+
+        // click (or press Enter / Space) to open and close a project
+        document.querySelectorAll('.project-box').forEach(function(box){
+            box.setAttribute('role', 'button');
+            box.setAttribute('aria-expanded', 'false');
+
+            function toggle(){
+                var isOpen = box.classList.toggle('open');
+                box.setAttribute('aria-expanded', isOpen);
+            }
+
+            box.addEventListener('click', toggle);
+            box.addEventListener('keydown', function(e){
+                if(e.key === 'Enter' || e.key === ' '){
+                    e.preventDefault();
+                    toggle();
+                }
+            });
+        });
     </script>
  
 </body>
 </html>
- 
