@@ -1,21 +1,24 @@
+
+Index
+ · HTML
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <title>XANDRA NICOLE ANSANO | Student Portfolio</title>
-
+ 
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
-
+ 
     <style>
-
+ 
         *{
             margin:0;
             padding:0;
             box-sizing:border-box;
             scroll-behavior:smooth;
         }
-
+ 
         body{
             background:
                 radial-gradient(circle at 12% 18%, rgba(244,194,194,0.30), transparent 38%),
@@ -28,9 +31,9 @@
             font-family: 'Inter', sans-serif;
             font-weight:300;
         }
-
+ 
         /* NAVIGATION */
-
+ 
         nav{
             background:#1a1a1a;
             display:flex;
@@ -43,7 +46,7 @@
             z-index:1000;
             box-shadow:0 2px 20px rgba(0,0,0,0.15);
         }
-
+ 
         nav h2{
             color:#f4c2c2;
             font-family:'Playfair Display', serif;
@@ -52,13 +55,13 @@
             letter-spacing:2px;
             white-space:nowrap;
         }
-
+ 
         nav ul{
             display:flex;
             list-style:none;
             gap:30px;
         }
-
+ 
         nav ul li a{
             text-decoration:none;
             color:#ccc;
@@ -67,13 +70,13 @@
             letter-spacing:1.5px;
             text-transform:uppercase;
         }
-
+ 
         nav ul li a:hover{
             color:#f4c2c2;
         }
-
+ 
         /* HOME */
-
+ 
         .home{
             height:100vh;
             display:flex;
@@ -84,7 +87,7 @@
             color:white;
             padding:20px;
         }
-
+ 
         /* grayed-out photo that stays behind the page and fades while scrolling */
         .bg-photo{
             position:fixed;
@@ -96,7 +99,7 @@
             background:linear-gradient(135deg,#1a1a1a 0%,#2d2d2d 100%);
             pointer-events:none;
         }
-
+ 
         .bg-photo::before{
             content:'';
             position:absolute;
@@ -108,9 +111,9 @@
             filter:grayscale(100%) blur(28px);
             opacity:0.4;
         }
-
+ 
         /* PROFILE PICTURE */
-
+ 
         .profile-pic{
             width:200px;
             height:200px;
@@ -123,10 +126,10 @@
             box-shadow:0 0 0 1px rgba(244,194,194,0.3),
                        0 20px 60px rgba(0,0,0,0.4);
         }
-
-
+ 
+ 
         /* HOME TEXT */
-
+ 
         .home h1{
             font-family:'Playfair Display', serif;
             font-size:48px;
@@ -135,13 +138,13 @@
             color:#ffffff;
             animation:glow 3s infinite alternate;
         }
-
+ 
         @keyframes glow{
             from{ text-shadow:0 0 10px rgba(244,194,194,0.3); }
             to{   text-shadow:0 0 25px rgba(244,194,194,0.7),
                               0 0 50px rgba(244,194,194,0.3); }
         }
-
+ 
         .home h3{
             margin-top:12px;
             color:#f4c2c2;
@@ -150,7 +153,7 @@
             letter-spacing:4px;
             text-transform:uppercase;
         }
-
+ 
         .home p{
             margin-top:16px;
             max-width:520px;
@@ -162,9 +165,9 @@
             letter-spacing:0.5px;
             color:#e0e0e0;
         }
-
+ 
         /* BUTTON */
-
+ 
         .btn{
             margin-top:36px;
             padding:13px 36px;
@@ -178,27 +181,27 @@
             letter-spacing:2px;
             text-transform:uppercase;
         }
-
+ 
         .btn:hover{
             background:#f4c2c2;
             color:#1a1a1a;
             transform:translateY(-2px);
             box-shadow:0 10px 30px rgba(244,194,194,0.3);
         }
-
+ 
         /* SECTIONS */
-
+ 
         section{
             padding:100px 10%;
             position:relative;
             z-index:1;
         }
-
+ 
         /* lets the photo peek through at the top of About, then turns solid */
         #about{
             background:linear-gradient(to bottom,rgba(250,250,250,0.35) 0,rgba(250,250,250,0.9) 90px,rgba(250,250,250,0) 220px);
         }
-
+ 
         section h2{
             text-align:center;
             margin-bottom:50px;
@@ -209,7 +212,7 @@
             font-weight:700;
             letter-spacing:1px;
         }
-
+ 
         section h2::after{
             content:'';
             display:block;
@@ -218,22 +221,22 @@
             background:#f4c2c2;
             margin:12px auto 0;
         }
-
+ 
         /* soft tinted bands that fade in and out */
         #skills{
             background:linear-gradient(180deg,transparent 0%,rgba(253,228,207,0.38) 30%,rgba(228,219,245,0.32) 70%,transparent 100%);
         }
-
+ 
         #projects{
             background:linear-gradient(180deg,transparent 0%,rgba(211,232,248,0.38) 30%,rgba(214,239,220,0.32) 70%,transparent 100%);
         }
-
+ 
         #contact{
             background:linear-gradient(180deg,transparent 0%,rgba(251,213,213,0.38) 40%,rgba(253,243,200,0.28) 80%,transparent 100%);
         }
-
+ 
         /* ABOUT */
-
+ 
         .about-container{
             background:white;
             padding:45px;
@@ -244,15 +247,15 @@
             font-size:15px;
             color:#444;
         }
-
+ 
         .about-container p{
             text-align:justify;
             text-align-last:left;
             hyphens:auto;
         }
-
+ 
         /* SKILLS (simple list) */
-
+ 
         .skills{
             list-style:none;
             display:grid;
@@ -261,7 +264,7 @@
             max-width:860px;
             margin:0 auto;
         }
-
+ 
         .skill-item{
             display:flex;
             align-items:center;
@@ -269,7 +272,7 @@
             padding:16px 4px;
             border-bottom:1px solid rgba(229,154,160,0.55);
         }
-
+ 
         .skill-item .ico{
             width:46px;
             height:46px;
@@ -283,7 +286,7 @@
             font-weight:700;
             color:#1a1a1a;
         }
-
+ 
         .skill-item .lbl{
             font-family:'Playfair Display', serif;
             font-size:21px;
@@ -291,31 +294,31 @@
             color:#1a1a1a;
             line-height:1.3;
         }
-
+ 
         .skill-item:nth-child(6n+1) .ico{ background:#fbd5d5; }
         .skill-item:nth-child(6n+2) .ico{ background:#fde4cf; }
         .skill-item:nth-child(6n+3) .ico{ background:#fdf3c8; }
         .skill-item:nth-child(6n+4) .ico{ background:#d6efdc; }
         .skill-item:nth-child(6n+5) .ico{ background:#d3e8f8; }
         .skill-item:nth-child(6n+6) .ico{ background:#e4dbf5; }
-
+ 
         /* PROJECTS */
-
+ 
         .projects{
             display:grid;
             grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
             gap:20px;
             align-items:start;
         }
-
+ 
         .project-box{
             background:white;
             padding:32px;
             border-radius:16px;
             box-shadow:0 2px 15px rgba(0,0,0,0.06);
         }
-
-
+ 
+ 
         .project-box h3{
             margin-bottom:0;
             transition:margin-bottom 0.4s ease;
@@ -324,7 +327,7 @@
             font-size:22px;
             font-weight:700;
         }
-
+ 
         .project-box::after{
             content:'Hover to read more';
             display:block;
@@ -335,7 +338,7 @@
             text-transform:uppercase;
             color:#9a4f58;
         }
-
+ 
         .project-box p{
             font-size:16px;
             font-weight:400;
@@ -346,24 +349,24 @@
             overflow:hidden;
             transition:max-height 0.5s ease, opacity 0.4s ease;
         }
-
+ 
         /* open on hover (or keyboard focus) */
         .project-box:hover p,
         .project-box:focus-within p{
             max-height:400px;
             opacity:1;
         }
-
+ 
         .project-box:hover h3,
         .project-box:focus-within h3{
             margin-bottom:12px;
         }
-
+ 
         .project-box:hover::after,
         .project-box:focus-within::after{
             display:none;
         }
-
+ 
         /* touch screens have no hover, so show everything open */
         @media (hover:none){
             .project-box p{
@@ -377,25 +380,25 @@
                 display:none;
             }
         }
-
+ 
         .project-box strong{
             font-weight:700;
             color:#1a1a1a;
         }
-
+ 
         .project-box:hover p + p,
         .project-box:focus-within p + p{
             margin-top:10px;
         }
-
+ 
         @media (hover:none){
             .project-box p + p{
                 margin-top:10px;
             }
         }
-
+ 
         /* CONTACT (calling card) */
-
+ 
         .contact-box{
             width:fit-content;
             max-width:100%;
@@ -411,7 +414,7 @@
             text-align:left;
             color:#222;
         }
-
+ 
         .card-top h3{
             font-family:'Playfair Display', serif;
             font-size:30px;
@@ -420,7 +423,7 @@
             letter-spacing:1px;
             line-height:1.2;
         }
-
+ 
         .card-top span{
             display:block;
             margin-top:6px;
@@ -433,14 +436,14 @@
             text-transform:uppercase;
             color:#7a3640;
         }
-
+ 
         .card-details p{
             font-size:15px;
             font-weight:400;
             line-height:1.9;
             color:#222;
         }
-
+ 
         .card-details strong{
             display:inline-block;
             width:84px;
@@ -450,7 +453,7 @@
             text-transform:uppercase;
             color:#7a3640;
         }
-
+ 
         @media(max-width:520px){
             .contact-box{
                 padding:26px 22px;
@@ -471,9 +474,9 @@
                 margin-bottom:14px;
             }
         }
-
+ 
         /* FOOTER */
-
+ 
         footer{
             background:#1a1a1a;
             color:#777;
@@ -484,61 +487,61 @@
             letter-spacing:2px;
             text-transform:uppercase;
         }
-
+ 
         footer span{
             color:#f4c2c2;
         }
-
+ 
         /* RESPONSIVE */
-
+ 
         @media(max-width:768px){
-
+ 
             nav{
                 flex-direction:column;
                 gap:12px;
             }
-
+ 
             nav h2{
                 font-size:17px;
                 letter-spacing:1.5px;
             }
-
+ 
             nav ul{
                 flex-wrap:wrap;
                 justify-content:center;
             }
-
+ 
             .home h1{
                 font-size:32px;
             }
-
+ 
             .home h3{
                 font-size:12px;
             }
-
+ 
             .profile-pic{
                 width:160px;
                 height:160px;
             }
-
+ 
             .about-container{
                 padding:28px;
             }
         }
-
+ 
     </style>
 </head>
-
+ 
 <body>
-
+ 
     <div class="bg-photo"></div>
-
+ 
     <!-- NAVIGATION -->
-
+ 
     <nav>
-
+ 
         <h2>XANDRA NICOLE ANSANO</h2>
-
+ 
         <ul>
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
@@ -546,87 +549,87 @@
             <li><a href="#projects">Projects</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
-
+ 
     </nav>
-
+ 
     <!-- HOME -->
-
+ 
     <section class="home" id="home">
-
+ 
         <img src="Myprofile.jpg" alt="Profile Picture" class="profile-pic">
-
+ 
         <h1>XANDRA NICOLE ANSANO</h1>
-
+ 
         <h3>2nd Year · BSIS · Aspiring UI/UX Designer</h3>
-
+ 
         <p>
             Passionate about design, technology, and creating visuals that mean something.
         </p>
-
+ 
         <a href="https://github.com/ansanoxandra" class="btn">
             Visit My GitHub
         </a>
-
+ 
     </section>
-
+ 
     <!-- ABOUT -->
-
+ 
     <section id="about">
-
+ 
         <h2>About Me</h2>
-
+ 
         <div class="about-container">
-
+ 
             <p>
                 Hello. My name is <strong>XANDRA NICOLE ANSANO</strong>,
                 a second-year college student currently taking up
                 Bachelor of Science in Information Systems at
                 Davao del Norte State College.
             </p>
-
+ 
             <br>
-
+ 
             <p>
                 Design has always been more than a skill for me. It is how I see the world.
                 Growing up around ink, paper, and printing machines at our family business
                 <strong>ART-TECH Computer Services</strong> shaped my understanding of how colors
                 work and how visuals communicate, long before I ever formally studied it.
             </p>
-
+ 
             <br>
-
+ 
             <p>
                 Now, as a BSIS student, I am merging that real-world experience with a deeper
                 passion for graphic design and UI/UX design, combining creativity with technology
                 to build experiences that are both beautiful and functional.
             </p>
-
+ 
             <br>
-
+ 
             <p>
                 I am currently improving my knowledge in Adobe Photoshop, digital layout design,
                 and coding. As part of my BSIS program, I am also developing skills in systems
                 analysis and design, which aligns closely with my goal of becoming a
                 UI/UX designer in the future.
             </p>
-
+ 
             <br>
-
+ 
             <p>
                 My goal is to continue growing as a designer and IT professional,
                 creating work that makes a real impact. I do not just make things look good. I make them mean something.
             </p>
-
+ 
         </div>
-
+ 
     </section>
-
+ 
     <!-- SKILLS -->
-
+ 
     <section id="skills">
-
+ 
         <h2>My Skills</h2>
-
+ 
         <ul class="skills">
             <li class="skill-item"><span class="ico">Ps</span><span class="lbl">Adobe Photoshop</span></li>
             <li class="skill-item"><span class="ico">Ca</span><span class="lbl">Canva Design</span></li>
@@ -638,145 +641,146 @@
             <li class="skill-item"><span class="ico">&#10003;</span><span class="lbl">Requirements Analysis</span></li>
             <li class="skill-item"><span class="ico">&lt;/&gt;</span><span class="lbl">Coding (Learning)</span></li>
         </ul>
-
+ 
     </section>
-
+ 
     <!-- PROJECTS -->
-
+ 
     <section id="projects">
-
+ 
         <h2>Projects</h2>
-
+ 
         <div class="projects">
-
+ 
             <div class="project-box" tabindex="0">
-
+ 
                 <h3>TAHI.PH (Ongoing Startup Project)</h3>
-
+ 
                 <p>
                     A directory and booking platform that helps customers in
                     Davao Region find and book trusted local seamstresses.
                     Built with my team, MOVA (Makers of Visionary Action).
                 </p>
-
+ 
                 <p>
                     <strong>My role:</strong> System Analyst and UI/UX Designer.
                     I analyzed the startup concept and the needs of customers,
                     turned them into requirements, and designed the platform's
                     screens and user flow.
                 </p>
-
+ 
             </div>
-
+ 
             <div class="project-box" tabindex="0">
-
+ 
                 <h3>Portfolio Website</h3>
-
+ 
                 <p>
                     A personal portfolio website built using HTML and CSS,
                     showcasing my skills, projects, and design work.
                 </p>
-
+ 
             </div>
-
+ 
             <div class="project-box" tabindex="0">
-
+ 
                 <h3>Google Site Portfolio</h3>
-
+ 
                 <p>
                     An online portfolio built on Google Sites featuring
                     my design services, work samples, and contact information.
                 </p>
-
+ 
             </div>
-
+ 
             <div class="project-box" tabindex="0">
-
+ 
                 <h3>Print & Layout Designs</h3>
-
+ 
                 <p>
                     Graphic design outputs including tarpaulin layouts,
                     ID photo editing, poster-making, and document formatting.
                 </p>
-
+ 
             </div>
-
+ 
             <div class="project-box" tabindex="0">
-
+ 
                 <h3>System Analysis Manuscript</h3>
-
+ 
                 <p>
                     A structured manuscript documenting the analysis, design,
                     and development of a proposed information system as part
                     of BSIS coursework.
                 </p>
-
+ 
             </div>
-
+ 
             <div class="project-box" tabindex="0">
-
+ 
                 <h3>IT Research Paper</h3>
-
+ 
                 <p>
                     An academic research paper exploring an IT-related topic
                     relevant to information systems and technology trends.
                 </p>
-
+ 
             </div>
-
+ 
         </div>
-
+ 
     </section>
-
+ 
     <!-- CONTACT -->
-
+ 
     <section id="contact">
-
+ 
         <h2>Contact</h2>
-
+ 
         <div class="contact-box">
-
+ 
             <div class="card-top">
                 <h3>Xandra Nicole Ansano</h3>
                 <span>BSIS Student · Aspiring UI/UX Designer</span>
             </div>
-
+ 
             <div class="card-details">
                 <p><strong>Email</strong> ansanoxandra@gmail.com</p>
                 <p><strong>GitHub</strong> github.com/ansanoxandra</p>
                 <p><strong>LinkedIn</strong> Xandra Nicole Ansano</p>
                 <p><strong>Location</strong> Panabo City, Davao del Norte, Philippines</p>
             </div>
-
+ 
         </div>
-
+ 
     </section>
-
+ 
     <!-- FOOTER -->
-
+ 
     <footer>
-
+ 
         <p>
             © 2026 <span>Xandra Nicole Ansano</span> · Student Portfolio
         </p>
-
+ 
     </footer>
-
+ 
     <script>
         // photo stays visible while the hero scrolls away, then is fully gone once About Me is in full view
         var bg = document.querySelector('.bg-photo');
         var about = document.getElementById('about');
-
+ 
         function fadePhoto(){
             var end = about.offsetTop;
             var o = 1 - (window.scrollY - 0.3 * end) / (0.7 * end);
             bg.style.opacity = Math.max(0, Math.min(1, o));
         }
-
+ 
         window.addEventListener('scroll', fadePhoto, {passive:true});
         window.addEventListener('resize', fadePhoto);
         fadePhoto();
     </script>
-
+ 
 </body>
 </html>
+ 
