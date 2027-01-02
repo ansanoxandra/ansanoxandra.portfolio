@@ -50,9 +50,13 @@ My goal is to continue growing as a designer and IT professional, creating work 
 
 ---
 
+### **🏆 Achievements**
+🏅 Senior High Academic Honor
+🏅 Poster Making Champion
+🏅 Photo Manipulation 
 
 ### **Contact**
 
-- Email: ansanoxandra@gmail.com
-- Location: Panabo City, Davao del Norte, Philippines
-- LinkedIn: [Xandra Nicole Ansano](https://www.linkedin.com/in/xandra-nicole-ansano-78208640a)
+Email:     ansanoxandra@gmail.com
+Location:  Panabo City, Davao del Norte, Philippines
+LinkedIn:  [Xandra Nicole Ansano](https://www.linkedin.com/in/xandra-nicole-ansano-78208640a)
